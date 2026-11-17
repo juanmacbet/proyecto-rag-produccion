@@ -1,0 +1,19 @@
+# Credenciales
+.env
+
+# Entorno virtual
+.venv/
+
+# Datos RAG
+data/
+
+# Archivos Python
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

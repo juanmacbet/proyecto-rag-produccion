@@ -1,0 +1,19 @@
+# Embeddings y recuperación
+sentence-transformers
+faiss-cpu
+
+# Modelo generativo Gemini
+google-genai
+
+# API
+fastapi
+uvicorn[standard]
+
+# Control de peticiones
+slowapi
+
+# Variables de entorno
+python-dotenv
+
+# Monitorización
+prometheus-fastapi-instrumentator
