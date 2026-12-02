@@ -3,3 +3,12 @@
 # Testing
 pytest
 httpx
+
+# Evaluación RAG
+ragas==0.4.3
+langchain-community<0.4
+requests==2.32.4
+instructor[google-genai]
+
+# Pruebas de carga
+locust==2.47.0

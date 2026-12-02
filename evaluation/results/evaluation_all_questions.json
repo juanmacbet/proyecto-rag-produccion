@@ -1,0 +1,826 @@
+{
+    "answerable": [
+        {
+            "question_id": 1,
+            "user_input": "What does artificial intelligence need to study to process data and solve problems in a way similar to humans?",
+            "reference": "Artificial intelligence needs to study how the human brain thinks, learns, and makes decisions when solving problems or executing tasks.",
+            "response": "Based on the provided context, AI has to study how the human brain \"thinks\", learns, and makes decisions when it tries to solve problems or execute a task.",
+            "retrieved_contexts": [
+                ".  •  Help machines find solutions to complex problems in a similar way that humans do and apply  similar logic in the form of heuristic (self-learning) algorithms to calculate and display the  required output.  An AI system is composed of two main elements - an agent and its surrounding environment.  An agent can be either a human or a machine. An agent can be anything that can perceive its  environment through sensors and act upon that environment through effectors. The  intelligence of agents is calculated by their ability to create goals and achieve them. Common  applications of AI include - Natural Language Processing, Gaming, Speech Recognition, Vision  Systems, and more, whose applications can be found across the Healthcare and  Automotive sectors etc.",
+                ". AI therefore has to study how the  human brain ‘thinks’, learns, and makes decisions when it tries to solve problems or execute a  task. The aim of AI is to improve technology by adding functionality related to the human acts  of reasoning, learning, and problem-solving. Here are a few practical examples to demonstrate  how AI has penetrated our everyday lives to provide services that we can use extensively to  make our lives easier."
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.980896720495644,
+                "context_precision": 0.49999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 2,
+            "user_input": "What are the two main elements of an AI system?",
+            "reference": "An AI system consists of an agent and its surrounding environment.",
+            "response": "Based on the provided context, the two main elements of an AI system are an agent and its surrounding environment.",
+            "retrieved_contexts": [
+                ".  •  Help machines find solutions to complex problems in a similar way that humans do and apply  similar logic in the form of heuristic (self-learning) algorithms to calculate and display the  required output.  An AI system is composed of two main elements - an agent and its surrounding environment.  An agent can be either a human or a machine. An agent can be anything that can perceive its  environment through sensors and act upon that environment through effectors. The  intelligence of agents is calculated by their ability to create goals and achieve them. Common  applications of AI include - Natural Language Processing, Gaming, Speech Recognition, Vision  Systems, and more, whose applications can be found across the Healthcare and  Automotive sectors etc.",
+                ". AI is thus a replication of how the human brain thinks,  learns, decides, and works, when it tries to solve problems (Bermudez, 2017) resulting in the  creation of an intelligent software system. The purpose of AI is to achieve improvisation in the  functionality of computers by way of functions related to human knowledge, such as problem- solving, reasoning, and learning.  Intelligence is made up of   • Reasoning  • Learning  • Problem Solving  • Perception  • Linguistic Intelligence"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9776619649809094,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 3,
+            "user_input": "How does cloud computing store, manage, and process data?",
+            "reference": "Cloud computing uses a robust network of remote servers connected via the Internet to store, manage, and process data.",
+            "response": "Based on the provided context, cloud computing stores, manage, and process data using a robust network of remote servers connected to each other and the user via the Internet, rather than a local server or individual personal computer.",
+            "retrieved_contexts": [
+                "12 Cloud Computing Services  Cloud Computing is the system of using a robust network of remote servers to store, manage,  and process data. It operates via a network of computers connected to each other and the user  via the Internet rather than a local server or individual personal computer. A cloud computing  system keeps its critical data on remote servers rather than distributing copies of the same  data files to individual client devices. Video-steaming cloud services stream data across the  Internet to a player application on the viewing device rather than using the local storage such  as  Digital Versatile Discs (DVD’s) or Compact Discs (CD’s).                       Fig 1.4: The working of  cloud computing  (Wikipedia)",
+                "13 Cloud Storage and its applications  The cloud is a term referred to as accessing data and software applications via a network  connection of remote servers, often large data centers using Internet connectivity (SDxCentral,  2019). Almost all software-based resources can operate in the cloud: A program or application,  a service, or even another simulated computer. Examples of cloud-based systems are –  OneDrive and Office 365.  Categories of Cloud Computing   Cloud ownership is often divided into three categories based on who has access to the services  or infrastructure. These are   •  Private - Built by companies for use by their employees and partners only.  •  Public - Available to anybody that wants to purchase or lease the services"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9772297540339757,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 4,
+            "user_input": "Where does a cloud computing system store its critical data?",
+            "reference": "It stores its critical data on remote servers.",
+            "response": "Based on the provided context, a cloud computing system keeps its critical data on remote servers.",
+            "retrieved_contexts": [
+                "12 Cloud Computing Services  Cloud Computing is the system of using a robust network of remote servers to store, manage,  and process data. It operates via a network of computers connected to each other and the user  via the Internet rather than a local server or individual personal computer. A cloud computing  system keeps its critical data on remote servers rather than distributing copies of the same  data files to individual client devices. Video-steaming cloud services stream data across the  Internet to a player application on the viewing device rather than using the local storage such  as  Digital Versatile Discs (DVD’s) or Compact Discs (CD’s).                       Fig 1.4: The working of  cloud computing  (Wikipedia)",
+                "13 Cloud Storage and its applications  The cloud is a term referred to as accessing data and software applications via a network  connection of remote servers, often large data centers using Internet connectivity (SDxCentral,  2019). Almost all software-based resources can operate in the cloud: A program or application,  a service, or even another simulated computer. Examples of cloud-based systems are –  OneDrive and Office 365.  Categories of Cloud Computing   Cloud ownership is often divided into three categories based on who has access to the services  or infrastructure. These are   •  Private - Built by companies for use by their employees and partners only.  •  Public - Available to anybody that wants to purchase or lease the services"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9650833928390801,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 5,
+            "user_input": "What techniques do cloud storage services use to improve data mobility and speed?",
+            "reference": "Cloud storage services use advanced data compression techniques to ensure greater data mobility at greater speed.",
+            "response": "Based on the provided context, cloud storage services usually employ advanced data compression techniques to ensure greater mobility of data at greater speed.",
+            "retrieved_contexts": [
+                ". All of these services are provided via  cloud-based services to us.   Cloud services can, with the relevant application, be used to gain faster access to unlimited  data and can be accessed from your smartphone, laptop, desktop or any device that has access  to the internet. Cloud storage services usually employ advanced data compression techniques,  thus ensuring greater mobility of data at greater speed.",
+                "12 Cloud Computing Services  Cloud Computing is the system of using a robust network of remote servers to store, manage,  and process data. It operates via a network of computers connected to each other and the user  via the Internet rather than a local server or individual personal computer. A cloud computing  system keeps its critical data on remote servers rather than distributing copies of the same  data files to individual client devices. Video-steaming cloud services stream data across the  Internet to a player application on the viewing device rather than using the local storage such  as  Digital Versatile Discs (DVD’s) or Compact Discs (CD’s).                       Fig 1.4: The working of  cloud computing  (Wikipedia)"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.7403352875324452,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 6,
+            "user_input": "What does Infrastructure as a Service (IaaS) provide to users?",
+            "reference": "IaaS provides users with subscription-based access to servers, operating systems, virtual machines, networks, and storage capabilities.",
+            "response": "Based on the provided context, Infrastructure as a Service (IaaS) provides the user, via a subscription (leasing), access to an infrastructure of servers, operating system, virtual machines, networks, and storage capabilities.",
+            "retrieved_contexts": [
+                "14 Categories of cloud computing services  Cloud computing services can be divided into three main categories (Giva, 2019) namely,   •  Infrastructure as a Service (IaaS): provides the user, via a subscription (leasing), access to an  infrastructure of servers, operating system, virtual machines, networks, and storage capabilities  on lease to their clients. Examples - Microsoft Azure.  •  Platform as a Service (PaaS): is a service used by companies to support the development and  testing of software applications without the need for large internal infrastructure. PaaS also  provides a range of tools for the developer which makes it ideally suited to the young  entrepreneur. Examples – Microsoft Azure",
+                ". Examples – Microsoft Azure.  •  Software as a Service (SaaS): enables users to connect to various cloud-based applications  through the Internet for a subscription fee. Examples – Office 365, Microsoft 365, Minecraft for  Education etc.  The above-mentioned services together constitute what is known as the Cloud Computing  Stack consisting of IaaS on top, PaaS in the middle, and SaaS on the bottom.  Whilst the usage of cloud-based storage solutions and services to support day-to-day tasks are  growing, it is necessary to keep in mind privacy and security concerns. It is imperative to  address in order to be vigilant in ensuring the security of the environment"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9793092113186055,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 7,
+            "user_input": "What is the main purpose of Platform as a Service (PaaS)?",
+            "reference": "PaaS supports the development and testing of software applications without requiring large internal infrastructure, while providing developers with a range of useful tools.",
+            "response": "Based on the provided context, the main purpose of Platform as a Service (PaaS) is to be used by companies to support the development and testing of software applications without the need for large internal infrastructure.",
+            "retrieved_contexts": [
+                "14 Categories of cloud computing services  Cloud computing services can be divided into three main categories (Giva, 2019) namely,   •  Infrastructure as a Service (IaaS): provides the user, via a subscription (leasing), access to an  infrastructure of servers, operating system, virtual machines, networks, and storage capabilities  on lease to their clients. Examples - Microsoft Azure.  •  Platform as a Service (PaaS): is a service used by companies to support the development and  testing of software applications without the need for large internal infrastructure. PaaS also  provides a range of tools for the developer which makes it ideally suited to the young  entrepreneur. Examples – Microsoft Azure",
+                ". Examples – Microsoft Azure.  •  Software as a Service (SaaS): enables users to connect to various cloud-based applications  through the Internet for a subscription fee. Examples – Office 365, Microsoft 365, Minecraft for  Education etc.  The above-mentioned services together constitute what is known as the Cloud Computing  Stack consisting of IaaS on top, PaaS in the middle, and SaaS on the bottom.  Whilst the usage of cloud-based storage solutions and services to support day-to-day tasks are  growing, it is necessary to keep in mind privacy and security concerns. It is imperative to  address in order to be vigilant in ensuring the security of the environment"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.7219075290984214,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 8,
+            "user_input": "How are IaaS, PaaS, and SaaS arranged in the Cloud Computing Stack?",
+            "reference": "IaaS is at the top, PaaS is in the middle, and SaaS is at the bottom.",
+            "response": "Based on the context, the Cloud Computing Stack consists of IaaS on top, PaaS in the middle, and SaaS on the bottom.",
+            "retrieved_contexts": [
+                ". Examples – Microsoft Azure.  •  Software as a Service (SaaS): enables users to connect to various cloud-based applications  through the Internet for a subscription fee. Examples – Office 365, Microsoft 365, Minecraft for  Education etc.  The above-mentioned services together constitute what is known as the Cloud Computing  Stack consisting of IaaS on top, PaaS in the middle, and SaaS on the bottom.  Whilst the usage of cloud-based storage solutions and services to support day-to-day tasks are  growing, it is necessary to keep in mind privacy and security concerns. It is imperative to  address in order to be vigilant in ensuring the security of the environment",
+                "14 Categories of cloud computing services  Cloud computing services can be divided into three main categories (Giva, 2019) namely,   •  Infrastructure as a Service (IaaS): provides the user, via a subscription (leasing), access to an  infrastructure of servers, operating system, virtual machines, networks, and storage capabilities  on lease to their clients. Examples - Microsoft Azure.  •  Platform as a Service (PaaS): is a service used by companies to support the development and  testing of software applications without the need for large internal infrastructure. PaaS also  provides a range of tools for the developer which makes it ideally suited to the young  entrepreneur. Examples – Microsoft Azure"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.774241009793901,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 9,
+            "user_input": "Why must customers understand the extent of security provided by the cloud provider?",
+            "reference": "Customers must understand the security provided by the cloud provider so they can add additional layers of security to protect their data.",
+            "response": "Based on the provided context, customers must be aware of the extent of security provided by the cloud provider in order that they can add additional layers of security to secure their data.",
+            "retrieved_contexts": [
+                ". The challenge here is that customers should be aware as to the extent of  security provided by the cloud provider in order that they can add additional layers of security  to secure their data.",
+                ". It is thus  important  to be aware of the security features used by many cloud service providers in order that the  customers can keep the data secure (Rashid, 2016). There could be various issues regarding  privacy and security of cloud storage such as:  •  Data breaches  •  Network security  •  Data Access  •  System vulnerabilities  •  Account hijacking  •  Malicious insiders  •  Permanent data loss  •  Compromised credentials and broken authentication  •  Hacked interfaces and APIs  The first layer of security is provided by the cloud provider whilst the second layer is provided  by the customer"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9812985420431142,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 10,
+            "user_input": "What is one primary aim of health-related AI applications?",
+            "reference": "One primary aim is to analyze the relationships between prevention or treatment techniques and patient outcomes.",
+            "response": "Based on the provided context, one primary aim of health-related AI applications is to analyze the relationships between prevention/treatment techniques and patient outcomes.",
+            "retrieved_contexts": [
+                "16 Areas of Application of AI in our Daily Life  Healthcare  One primary aim of health-related AI applications is to analyze the relationships between  prevention/treatment techniques and patient outcomes. AI programs have been developed  and applied amongst others to practices such as the entire diagnosis processes, treatment  development, drug development, customized medication, and patient monitoring and care  (PwC, 2019).  The medical world is increasingly using AI and the Internet of Medical Things (IoMT) for  helping citizens via the range of consumer health applications available today (PwC, 2019).  Such medical applications are a great source of encouragement and support for people to  develop and follow a healthy lifestyle",
+                ". AI therefore has to study how the  human brain ‘thinks’, learns, and makes decisions when it tries to solve problems or execute a  task. The aim of AI is to improve technology by adding functionality related to the human acts  of reasoning, learning, and problem-solving. Here are a few practical examples to demonstrate  how AI has penetrated our everyday lives to provide services that we can use extensively to  make our lives easier."
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9588048349022814,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 11,
+            "user_input": "How have advancements in AI improved medical diagnosis and treatment?",
+            "reference": "Advancements in AI have increased the rate of correct diagnoses and error-free treatment applications, helping doctors better understand patients’ problems and improve feedback, and the identification of related medical problems.",
+            "response": "Based on the provided context, advancements in AI have improved medical diagnosis and treatment in the following ways:\n\n* They have increased the rate of correct diagnosis.\n* They have allowed for the error-free application of treatment options.\n* They have led to a better understanding of patients’ problems by doctors.\n* They have increased the rate of quality feedback, guidance, and counselling, as well as the identification of other potentially related medical problems.\n* They help process large amounts of data generated by the health sector, enabling doctors to make timely and appropriate decisions.",
+            "retrieved_contexts": [
+                ". With proactive health management, technology has put  the person in control of their own health and holistic well-being.  Additionally, advancements in AI have increased the rate of correct diagnosis and error-free  application of treatment options. This has led to a better understanding of patients’ problems  by doctors, and increased the rate of quality feedback, guidance and counselling, and the  identification of other potentially related medical problems.  The inclusion of AI-based technologies in the medical world has improved services given the  fact that the health sector generates large amounts of data which when processed leads to  timely and appropriate decisions which can be taken by the doctors",
+                "16 Areas of Application of AI in our Daily Life  Healthcare  One primary aim of health-related AI applications is to analyze the relationships between  prevention/treatment techniques and patient outcomes. AI programs have been developed  and applied amongst others to practices such as the entire diagnosis processes, treatment  development, drug development, customized medication, and patient monitoring and care  (PwC, 2019).  The medical world is increasingly using AI and the Internet of Medical Things (IoMT) for  helping citizens via the range of consumer health applications available today (PwC, 2019).  Such medical applications are a great source of encouragement and support for people to  develop and follow a healthy lifestyle"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.6650311046862205,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 12,
+            "user_input": "How does AI use predictive analytics to support clinical decision-making?",
+            "reference": "AI processes large amounts of healthcare data and uses pattern recognition to identify risk patterns in patients or predispositions to certain diseases, supporting timely and appropriate clinical decisions.",
+            "response": "Based on the provided context, AI uses pattern recognition to identify risk patterns in patients or those who have a predisposition to certain diseases. \n\nHowever, the context does not explicitly detail the step-by-step mechanism of *how* predictive analytics uses this to support clinical decision-making beyond stating that it is used for this purpose and relies on pattern recognition for identifying risks and predispositions.",
+            "retrieved_contexts": [
+                ". This technology is known  as predictive analytics and is often used to support data-based clinical decision making. AI uses  pattern recognition to identify risk patterns in the patients or those who have a predisposition  to certain diseases.   Fig 1.6 Areas of Use of AI and Robotics in Healthcare    Image Courtesy - (PWC, 2019)",
+                ". AI therefore has to study how the  human brain ‘thinks’, learns, and makes decisions when it tries to solve problems or execute a  task. The aim of AI is to improve technology by adding functionality related to the human acts  of reasoning, learning, and problem-solving. Here are a few practical examples to demonstrate  how AI has penetrated our everyday lives to provide services that we can use extensively to  make our lives easier."
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.46252618321724703,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 13,
+            "user_input": "How do AI-supported robots assist doctors during complex surgeries?",
+            "reference": "They perform repetitive tasks and, in some cases, take over elements of complex and delicate surgery under the surgeon’s control.",
+            "response": "Based on the provided context, AI-supported robots assist doctors during complex surgeries by performing repetitive tasks and, in some cases, taking over elements of complex and delicate surgery under the control of the surgeon.",
+            "retrieved_contexts": [
+                "17 In the past, robot arms were used in medical labs, however, with current developments in  technology, AI-supported robots assist the doctors even during complex surgeries performing  repetitive tasks and in some cases, under control of the surgeon, take over elements of  complex and delicate surgery.   Intelligent robots in the future will likely completely transform the way the elderly are cared for,  giving them more independence and thus reducing the need of care homes and  hospitalization.  AI-based systems are being engaged to have human-like conversations with  elderly people to keep their minds sharp as well as paying a variety of games to assist in  warding off dementia.  Agriculture  AI is being used extensively in agriculture (Intel, 2019)",
+                ". This technology is known  as predictive analytics and is often used to support data-based clinical decision making. AI uses  pattern recognition to identify risk patterns in the patients or those who have a predisposition  to certain diseases.   Fig 1.6 Areas of Use of AI and Robotics in Healthcare    Image Courtesy - (PWC, 2019)"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9652852962250228,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 14,
+            "user_input": "How is AI being used in agriculture to help address future global food demands?",
+            "reference": "AI is used to count blooms, predict crop yields, detect pests, and identify which crops are likely to provide the best returns, helping address the challenge of feeding a growing global population.",
+            "response": "Based on the provided context, AI is being used in agriculture to help address future global challenges in the following ways:\n\n* Counting the number of blooms to predict yield in the fields.\n* Detecting pests.\n* Predicting which of the sown crops will yield the best possible returns.\n* Sending sowing advisories to participating farmers on the optimal date to sow (via apps like the AI Sowing App developed by Microsoft in collaboration with ICRISAT, requiring only a feature phone).\n* Assisting in weather prediction and simulating the impact of current and emerging trends on yield and global produce.\n* Developing agricultural robots (autonomous machinery) to manage essential tasks, such as harvesting crops at a higher volume and faster pace than human laborers, which saves both cost and time.",
+            "retrieved_contexts": [
+                ".  Agriculture  AI is being used extensively in agriculture (Intel, 2019). From counting the number of blooms to  predict the yield in the fields, to the detection of pests and predicting which of the sown crops  will yield the best possible returns, technology is being readied to meet a future global  challenge. According to United Nations’ population division, the entire world population is  estimated to touch 9.7 billion by the year 2050 (UN DESA, 2015) and the challenge we will face  will be to feed such a growing population.   Microsoft in collaboration with ICRISAT, has developed an AI Sowing App powered by  Microsoft Cortana Intelligence Suite including Machine Learning and Power BI. The app sends  sowing advisories to participating farmers on the optimal date to sow",
+                ". The best part – the  farmers don’t need to install any sensors in their fields or incur any capital expenditure. All they  need is a feature phone capable of receiving text messages (Microsoft 2017).  Artificial Intelligence can be used in agriculture to assist in weather prediction and simulate the  impact of current and emerging trends on yield, and therefore global produce.  Here are three  major categories of applications of AI in agriculture:  •  Agricultural Robots – Development and programming of autonomous machinery to manage  essential tasks in agriculture such as harvesting of the crops at a higher volume and faster pace  than human laborers. This will save both cost and time"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.6793650376253503,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 15,
+            "user_input": "How can artificial intelligence help predict agricultural yields?",
+            "reference": "AI can assist with weather prediction and simulate the impact of current and emerging trends on crop yields and global agricultural production.",
+            "response": "Based on the provided context, artificial intelligence can help predict agricultural yields by:\n\n* Counting the number of blooms in the fields\n* Predicting the yield in the fields\n* Simulating the impact of current and emerging trends on yield (and therefore global produce)",
+            "retrieved_contexts": [
+                ". The best part – the  farmers don’t need to install any sensors in their fields or incur any capital expenditure. All they  need is a feature phone capable of receiving text messages (Microsoft 2017).  Artificial Intelligence can be used in agriculture to assist in weather prediction and simulate the  impact of current and emerging trends on yield, and therefore global produce.  Here are three  major categories of applications of AI in agriculture:  •  Agricultural Robots – Development and programming of autonomous machinery to manage  essential tasks in agriculture such as harvesting of the crops at a higher volume and faster pace  than human laborers. This will save both cost and time",
+                ".  Agriculture  AI is being used extensively in agriculture (Intel, 2019). From counting the number of blooms to  predict the yield in the fields, to the detection of pests and predicting which of the sown crops  will yield the best possible returns, technology is being readied to meet a future global  challenge. According to United Nations’ population division, the entire world population is  estimated to touch 9.7 billion by the year 2050 (UN DESA, 2015) and the challenge we will face  will be to feed such a growing population.   Microsoft in collaboration with ICRISAT, has developed an AI Sowing App powered by  Microsoft Cortana Intelligence Suite including Machine Learning and Power BI. The app sends  sowing advisories to participating farmers on the optimal date to sow"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.4226600426560325,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 16,
+            "user_input": "How can AI-powered chatbots improve customer interactions in the retail industry?",
+            "reference": "AI-powered chatbots interact with customers to understand their enquiries or purchases and respond accordingly.",
+            "response": "Based on the provided context, AI-powered chatbots interact with customers to understand their enquiries or purchases and react accordingly.",
+            "retrieved_contexts": [
+                "18 Retail   The future of retailing is in the partnership of employees with AI technology to introduce ways  of optimizing the performance of the business. (Bayern, 2019).  AI in retail can be used in specific areas such as supply chain planning, demand forecasting,  customer intelligence, marketing, advertising and campaign management, and pricing and  promotion of products or services. AI can enable more efficient processing of supply chains  and returns in the retail industry. It is also being used to develop chatbots which interact with  customers to understand their enquiries or purchase and react accordingly",
+                ". (Hudson, 2019).  One of the many benefits of using AI-driven machines is that it can predict activities that  increase sales (Trivedi, 2019). For example, if the customer is issued a cashback for a purchase,  this may prompt them to buy more, therefore generating more sales. Another benefit of AI in  retail is to improve the customer experience by  strengthening engagement with the customer,  with the aim of building a long-term loyal relationship.  The data set required in this example would be sales data correlated against customer  information. This data set is run through the appropriate machine learning algorithm to  produce an AI model. This model is translated into ways in which the retailer can increase  turnover by providing the customer what they want and when they want it"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.5356462895915073,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 17,
+            "user_input": "How does AI assist human resources departments in workforce recruitment?",
+            "reference": "AI helps managers create convincing job requirements by analyzing data from similar job postings that have been successful.",
+            "response": "Based on the provided context, AI assists human resources departments in workforce recruitment in the following ways:\n\n* It helps managers come up with convincing job requirements by using data from similar job postings that have borne fruit.\n* Organizations can use AI-based applications to allow job candidates to schedule their interviews with the interview panel at a time suitable for all parties.\n* Some applications make use of AI technology components to match the requirements of employers to those of candidates based on the candidates' credentials, skills, and experiences.",
+            "retrieved_contexts": [
+                ".  Productivity at work  AI-powered applications and apps are prevalent at work too, assisting the human resources  department in workforce recruitment. The technology helps managers come up with  convincing job requirements using data from similar job postings which have borne fruit  (Greene, 2019). AI is also supporting scheduling meetings, writing emails, making  appointments and reminding people of various important business and personal tasks that one  might miss out, thus helping users to manage their time well. This document itself was created  using AI techniques in language definition by checking for correct spelling and grammar and  suggesting possible changes to the wording.    Artificial Intelligence works independently of following instructions to fulfill repetitive tasks",
+                "19 time and upon handling multiple cases, the learning element of AI becomes more intuitive in  processing the information. For example, it can propose new operations based on past  budgetary results, talent cost, employment plans, etc.  Organizations can use AI-based applications to allow job candidates to schedule their interview  with the interview panel at a time suitable for all parties. Some applications such as those used  by Stella and Koru (Greene, 2019) make use of AI technology components to match the  requirement of the employers to that of the candidates based on the candidates’ credentials,  skills and the experiences"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.5811011746093,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 18,
+            "user_input": "How does artificial intelligence predict and fulfill subsequent instructions and tasks?",
+            "reference": "AI identifies patterns and draws intelligent connections, enabling it to predict and fulfill the next set of instructions and tasks independently when performing repetitive tasks.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". AI therefore has to study how the  human brain ‘thinks’, learns, and makes decisions when it tries to solve problems or execute a  task. The aim of AI is to improve technology by adding functionality related to the human acts  of reasoning, learning, and problem-solving. Here are a few practical examples to demonstrate  how AI has penetrated our everyday lives to provide services that we can use extensively to  make our lives easier.",
+                "7  Overview of AI  Artificial Intelligence  Artificial Intelligence (AI) has been an integral part of our lives whether we have realized it or  not. When we book a ticket online, scroll through our newsfeed on our social networking  account, or read the recommendations from an ecommerce site, we are engaging with an AI  component in the background (Medium, 2019). Even the simple chat assistant that we  sometimes encounter whilst shopping online or ordering food is driven by AI.  Fig 1.1: Applications of Artificial Intelligence  Artificial Intelligence is an attempt to make a computer, a robot, or other piece of technology  ‘think’ and process data in the same way as we humans do"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 0.0,
+                "answer_correctness": 0.12430129037856501,
+                "context_precision": 0.0,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "question_id": 19,
+            "user_input": "How does AI help users play music through voice commands on their smartphones?",
+            "reference": "The phone analyzes the user's speech, understands the command, searches for the requested song, and plays it.",
+            "response": "Based on the provided context, AI helps users play music through voice commands by analyzing their speech, understanding the task, and running a search to find the song before playing it.",
+            "retrieved_contexts": [
+                ". Another AI-based application known as the Palatine Analytics offers  various tools to managers that help measure the performance of employees, and even select  the right employee for promotion without the element of human bias.  Personal Life  Our personal life is full of examples of AI being used daily. Our engagement is seamless and  therefore goes almost unnoticed. However, many of the apps we run on our smartphones are  all AI-powered. When we want to listen to music we speak a command, our phone analyses our  speech, understands the task, and runs a search to find the song before playing it",
+                ". AI therefore has to study how the  human brain ‘thinks’, learns, and makes decisions when it tries to solve problems or execute a  task. The aim of AI is to improve technology by adding functionality related to the human acts  of reasoning, learning, and problem-solving. Here are a few practical examples to demonstrate  how AI has penetrated our everyday lives to provide services that we can use extensively to  make our lives easier."
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9662165867705338,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 20,
+            "user_input": "What potential role could fully functional humanoid robots play in the future?",
+            "reference": "Fully functional humanoid robots could work alongside humans and provide support in their homes.",
+            "response": "Based on the provided context, a fully functional humanoid robot could be capable of working with us or even supporting us in our homes.",
+            "retrieved_contexts": [
+                "20 AI and Its Applications  AI is growing in its applications, some even with impressive capabilities such as self-driving  vehicles or social humanoids. Though currently, we do not have a fully functional AI based  robot, it seems just a matter of time before we will have a fully functional humanoid capable of  working with us or even supporting us in our homes.  Here are a few applications which we regularly use which are extremely important in  developing any technology that can engage in the same way humans can be in real life.    Natural Language Generation (NLG)  Natural Language Generation (NLG) is a sub-discipline of AI that recognizes human language  in text form and converts it into a form which enables the computer system to communicate  the data efficiently and accurately",
+                "17 In the past, robot arms were used in medical labs, however, with current developments in  technology, AI-supported robots assist the doctors even during complex surgeries performing  repetitive tasks and in some cases, under control of the surgeon, take over elements of  complex and delicate surgery.   Intelligent robots in the future will likely completely transform the way the elderly are cared for,  giving them more independence and thus reducing the need of care homes and  hospitalization.  AI-based systems are being engaged to have human-like conversations with  elderly people to keep their minds sharp as well as paying a variety of games to assist in  warding off dementia.  Agriculture  AI is being used extensively in agriculture (Intel, 2019)"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9758239191563268,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 21,
+            "user_input": "What is the main purpose of Natural Language Generation (NLG)?",
+            "reference": "NLG recognizes human language in text form and converts it into a format that enables computer systems to communicate data efficiently and accurately.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                "21 “A picture may be worth 1,000 words, but concise descriptions and annotations can help people understand  and better interpret data. Natural language generation (NLG) technology interprets data and offers  background context or analysis through textual descriptions.”    Speech recognition  Speech recognition is a technology whereby the systems capture the natural conversations  with a human, analyzes said data, and converts the same, when required to, into instructions to  perform the given tasks. It is used in voice-response interactive systems and mobile apps. For  example, almost all smartphones have the built-in ability to convert speech into text",
+                ". For example, it is used to take raw market data and generate  reports of market summaries. It can also be used to generate short pieces of text in interactive  conversations (a chatbot) which might even be read out by a text-to-speech system.  Another important use of NLG is the classification of text. This is specifically used in the control  of spam. Several email providers use similar NLG-based services to analyze the content of the  emails in order to understand whether the mail is genuine or fake.  NLG can help us to do the following:  •  Manually search data, comparing or scanning tables  •  Analyzing charts, metrics or maps  •  Developing recurring status reports  Fig 1.7 NLG creating reports  Image credit: https://narrativescience.com/what-is-natural-language-generation/"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 0.0,
+                "answer_correctness": 0.12314983497596405,
+                "context_precision": 0.0,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "question_id": 22,
+            "user_input": "What is speech recognition technology used for?",
+            "reference": "Speech recognition captures and analyzes human speech and converts it into instructions to perform tasks when required.",
+            "response": "Based on the provided context, speech recognition technology is used in:\n\n* The medical world\n* Defense\n* Home automation\n* Gaming\n* General robotics\n* Voice-response interactive systems\n* Mobile apps (such as converting speech into text on smartphones)",
+            "retrieved_contexts": [
+                ". The  technology of recognizing speech is also used in the medical world, defense, home  automation, gaming and even in general robotics (Lifewire, 2019).  However, there are times when speech recognition does not work the way it should. This  happens at times when different people pronounce the same word in a totally different manner  or accent altogether, although systems are becoming more adept at learning such differences.  Another scenario where the software may fail is when there is a great deal of background  noise. Unless good quality noise cancelling microphones are used, the software will pick up the  noise and may therefore not be able to interpret it well",
+                "21 “A picture may be worth 1,000 words, but concise descriptions and annotations can help people understand  and better interpret data. Natural language generation (NLG) technology interprets data and offers  background context or analysis through textual descriptions.”    Speech recognition  Speech recognition is a technology whereby the systems capture the natural conversations  with a human, analyzes said data, and converts the same, when required to, into instructions to  perform the given tasks. It is used in voice-response interactive systems and mobile apps. For  example, almost all smartphones have the built-in ability to convert speech into text"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.18767531865745923,
+                "context_precision": 0.49999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 23,
+            "user_input": "How do RPA systems create and execute automated tasks?",
+            "reference": "RPA systems create a list of actions by observing a user performing a task in software, then automate the task by repeating those actions directly in the software.",
+            "response": "Based on the provided context, RPA systems develop the action list by watching the user perform the task inside the software, and then they perform the automation by repeating those tasks directly in the software.",
+            "retrieved_contexts": [
+                ".  In traditional  workflow automation tools, a software developer produces a list of actions to automate a task  using a dedicated scripting language. RPA systems develop the action list by watching the user  perform that task inside the software and then perform the automation by repeating those  tasks directly in the software.  Conversational AI  Conversational AI is a set of technologies that enable computers to simulate conversations and  refers to the use of messaging apps, speech-based assistants and chatbots to automate  communication and create personalized customer experiences at scale. This form of AI is  preferred because it is time-bound and engaging",
+                "23 constructive decisions can be made. It is currently being used to identify patterns and  categorize applications that are only compatible with large-scale data sets.  Biometrics  This technology is used to identify, measure, and analyze the physical aspects of the body’s  structure and form. It allows for technology to use more natural forms of interactions between  humans and machines, including touch, fingerprints, gait, speech, eye, and body language  recognition. It is often used as a way of confirming identity or identifying a command such as  waving at your Xbox or putting your finger on a scanner.  Robotic Processes Automation (RPA)  Robotic processes automation is a form of business process automation"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9810323927997174,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 24,
+            "user_input": "How can Conversational AI improve customer service in businesses?",
+            "reference": "Conversational AI can keep customers engaged, personalize their experiences, handle large numbers of queries simultaneously, reduce query resolution time, and resolve queries effectively.",
+            "response": "Based on the provided context, Conversational AI can improve customer service in businesses in the following ways:\n\n* It keeps the customer engaged through conversation while simultaneously working on the customer satisfaction aspect of the transaction in the background.\n* It can reduce query resolution time and solve queries effectively, even when the number of queries handled by a business is quite large.",
+            "retrieved_contexts": [
+                ". This form of AI is  preferred because it is time-bound and engaging. In business, the element of conversation  keeps the customer engaged whilst, in the background, it can simultaneously work on the  customer satisfaction aspect of the transaction. The number of queries that can be handled by  a business can be quite large and as such the use of Conversational AI can reduce the query  resolution time and queries can be solved effectively.   Natural Language Processing (NLP)  Natural Language Processing is an application of Artificial Intelligence which enables machines  to both process and comprehend human language in the way it is written",
+                ". Development of  customer-facing AI functionality such as self-service checkouts are designed to benefit retailers  by reducing costs and increasing sales throughput, and assist customers in a trouble-free  shopping experience, thereby increasing customer satisfaction.  How can AI help retailers in their business? As we all know AI is powered by data, the system  needs to collect the right kind of data in order to recognize a pattern act on that pattern,  learning as it goes, analyzing trends and commonalities in the data. Customer data is used to  produce  an appropriate model to solve specific problems such as customer satisfaction,  purchasing trends, routes taken by customers through the store, maintain the correct stock  level etc. (Hudson, 2019)"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.7834723065964156,
+                "context_precision": 0.9999999999,
+                "context_recall": 0.8
+            }
+        },
+        {
+            "question_id": 25,
+            "user_input": "What are the two tasks performed by Natural Language Understanding (NLU)?",
+            "reference": "Intent classification and entity extraction.",
+            "response": "Based on the provided context, the two tasks performed by Natural Language Understanding (NLU) are intent classification and entity extraction.",
+            "retrieved_contexts": [
+                ". In recent times,  deep learning models can not only analyze large volumes of text but can also come up with  services such as those providing a summarization of text, language translation, context  modelling, and even sentiment analysis (MadyMantha, 2019). Natural Language Understanding  (NLU) is a branch of NLP that converts the natural language spoken by humans into structured  data. It can perform two tasks - intent classification and entity extraction.   The intent of a user is defined as what a user is trying to convey or accomplish. For example,  when we read a sentence, we immediately understand the meaning or intent behind that  sentence. Intent classification is a two-step process",
+                "21 “A picture may be worth 1,000 words, but concise descriptions and annotations can help people understand  and better interpret data. Natural language generation (NLG) technology interprets data and offers  background context or analysis through textual descriptions.”    Speech recognition  Speech recognition is a technology whereby the systems capture the natural conversations  with a human, analyzes said data, and converts the same, when required to, into instructions to  perform the given tasks. It is used in voice-response interactive systems and mobile apps. For  example, almost all smartphones have the built-in ability to convert speech into text"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9538064789842853,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 26,
+            "user_input": "What is entity extraction in Natural Language Processing?",
+            "reference": "Entity extraction is the process of recognizing key pieces of information in a text, such as the time, place, and name of a user, to provide additional context related to intent.",
+            "response": "Based on the provided context, entity extraction is defined as the process of recognizing key pieces of information in a given text.",
+            "retrieved_contexts": [
+                ". In recent times,  deep learning models can not only analyze large volumes of text but can also come up with  services such as those providing a summarization of text, language translation, context  modelling, and even sentiment analysis (MadyMantha, 2019). Natural Language Understanding  (NLU) is a branch of NLP that converts the natural language spoken by humans into structured  data. It can perform two tasks - intent classification and entity extraction.   The intent of a user is defined as what a user is trying to convey or accomplish. For example,  when we read a sentence, we immediately understand the meaning or intent behind that  sentence. Intent classification is a two-step process",
+                "24 Entity extraction is defined as the process of recognizing key pieces of information in a given  text. Things like the time, place and name of a user all provide additional context and  information related to intent. Intent classification and entity extraction are the two primary  drivers of conversational AI.  Application Program Interfaces (APIs)  An Application Program Interface (API) is a set of routines, protocols, and tools for building  software applications. The aim of introducing APIs is to help developers build intelligent  applications without having direct AI or data science skills or knowledge. The goal of Microsoft  Azure Cognitive Services is to help developers create applications that can see, hear, speak,  understand, and even begin to reason"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.5954172076882449,
+                "context_precision": 0.49999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 27,
+            "user_input": "What is the main purpose of APIs in AI application development?",
+            "reference": "APIs help developers build intelligent applications without requiring direct AI or data science skills or knowledge.",
+            "response": "Based on the provided context, the aim of introducing APIs is to help developers build intelligent applications without having direct AI or data science skills or knowledge.",
+            "retrieved_contexts": [
+                "24 Entity extraction is defined as the process of recognizing key pieces of information in a given  text. Things like the time, place and name of a user all provide additional context and  information related to intent. Intent classification and entity extraction are the two primary  drivers of conversational AI.  Application Program Interfaces (APIs)  An Application Program Interface (API) is a set of routines, protocols, and tools for building  software applications. The aim of introducing APIs is to help developers build intelligent  applications without having direct AI or data science skills or knowledge. The goal of Microsoft  Azure Cognitive Services is to help developers create applications that can see, hear, speak,  understand, and even begin to reason",
+                ". AI is thus a replication of how the human brain thinks,  learns, decides, and works, when it tries to solve problems (Bermudez, 2017) resulting in the  creation of an intelligent software system. The purpose of AI is to achieve improvisation in the  functionality of computers by way of functions related to human knowledge, such as problem- solving, reasoning, and learning.  Intelligence is made up of   • Reasoning  • Learning  • Problem Solving  • Perception  • Linguistic Intelligence"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9886942893332645,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 28,
+            "user_input": "How are public datasets used in machine learning?",
+            "reference": "Public datasets are used to train machine learning models and improve predictive analysis.",
+            "response": "Based on the provided context, these datasets are used to train the models used for machine learning and thus improve the function of the predictive analysis.",
+            "retrieved_contexts": [
+                ".  These datasets are used to train the models used for machine learning and thus improve the  function of the predictive analysis. One such example is Azure’s Open Datasets which many use  to share public datasets, and even use them for their own analysis (Azure, 2019). Azure’s Open  Datasets include datasets pertaining to the weather forecast, historical weather, list of holidays  and many more.  •  Private datasets are those sets of data that can be used or accessed by a limited number of  people. These people are either a part of a group or an organization. The use of the datasets is  limited to the group and cannot be shared with people outside the group. For example,  enterprise datasets with access control of any organization or a group",
+                ".  •  Semi-public datasets are those which are open to the public and can be shared but require a  login Id and password to access.    Using Public Use Datasets  Using public datasets can be easy as the data is free to use. However, there are certain pointers  that need to be kept in mind to ensure that there are no concerns regarding the quality and  availability of data. Ask yourself the following questions before choosing a publicly available  data set (Price, 2015)  •  What is the quality of the data in the dataset?  •  Analyse the probable data collection methods  •  Analyse the original purpose of data  •  Check the author details or organisation credentials  •  Is the data codebook or manual available to view?"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9672408476454613,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 29,
+            "user_input": "Who can access private datasets?",
+            "reference": "Private datasets can only be accessed by a limited number of people within a specific group or organization and cannot be shared with people outside that group.",
+            "response": "Based on the provided context, private datasets can be accessed by a limited number of people who are either a part of a group or an organization.",
+            "retrieved_contexts": [
+                ".  These datasets are used to train the models used for machine learning and thus improve the  function of the predictive analysis. One such example is Azure’s Open Datasets which many use  to share public datasets, and even use them for their own analysis (Azure, 2019). Azure’s Open  Datasets include datasets pertaining to the weather forecast, historical weather, list of holidays  and many more.  •  Private datasets are those sets of data that can be used or accessed by a limited number of  people. These people are either a part of a group or an organization. The use of the datasets is  limited to the group and cannot be shared with people outside the group. For example,  enterprise datasets with access control of any organization or a group",
+                ".  •  Semi-public datasets are those which are open to the public and can be shared but require a  login Id and password to access.    Using Public Use Datasets  Using public datasets can be easy as the data is free to use. However, there are certain pointers  that need to be kept in mind to ensure that there are no concerns regarding the quality and  availability of data. Ask yourself the following questions before choosing a publicly available  data set (Price, 2015)  •  What is the quality of the data in the dataset?  •  Analyse the probable data collection methods  •  Analyse the original purpose of data  •  Check the author details or organisation credentials  •  Is the data codebook or manual available to view?"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.8261007296115974,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 30,
+            "user_input": "Why is a good internet connection with no download limits important when using public datasets?",
+            "reference": "Public dataset files are often very large and occupy a lot of memory, so a good internet connection and unlimited downloading are important.",
+            "response": "Based on the provided context, a good internet service with no download limits is important because a majority of public dataset files tend to occupy a lot of memory and therefore are huge.",
+            "retrieved_contexts": [
+                "27 •  The kind of data depicted in the dataset   •  The number of times the dataset has been used in the past by different people?  •  What are the variables available in the dataset and how have they been defined?  •  What kind of analysis can define the measurement of the variables?  •  What is the actual or the estimated dataset? (How recent is the data?)  •  Is there any missing data? What could be the possible place of origin of the data?  Apart from the above-mentioned points to be taken into consideration, it is important that  before using a public dataset one must ensure that the speed of internet service is good and  there is no limit to downloading. This is because a majority of the public dataset files tend to  occupy a lot of memory and therefore are huge",
+                ".  •  Semi-public datasets are those which are open to the public and can be shared but require a  login Id and password to access.    Using Public Use Datasets  Using public datasets can be easy as the data is free to use. However, there are certain pointers  that need to be kept in mind to ensure that there are no concerns regarding the quality and  availability of data. Ask yourself the following questions before choosing a publicly available  data set (Price, 2015)  •  What is the quality of the data in the dataset?  •  Analyse the probable data collection methods  •  Analyse the original purpose of data  •  Check the author details or organisation credentials  •  Is the data codebook or manual available to view?"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9787986027203636,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 31,
+            "user_input": "How can collected personal data be misused?",
+            "reference": "Collected personal data can be misused for privacy breaches, blackmail, and other illegal activities. It may reveal an individual's daily routines, interests, beliefs, and personal activities, potentially causing discomfort or embarrassment if their identity is revealed.",
+            "response": "Based on the provided context, collected personal data can be misused for:\n* Breach of privacy\n* Blackmail\n* Other illegal activities\n* Knowing the pattern of daily activities of an individual (extracted from data related to their personal routine, interests, or beliefs)",
+            "retrieved_contexts": [
+                ".   Data points collected over a period of time may, or may not, be associated with people. There  is always a strong potential for misuse, breach of privacy, blackmail, and other illegal activities  (Hand, 2018). For example, data collected through the usage of credit cards or recorded via  interactions with a ‘digital personal assistants’ can be misused as there is immense personal  data that can be extracted. This could be related to the personal routine of an individual or  something related to their interests or even beliefs. Such possibilities can lead to someone  knowing the pattern of daily activities of an individual (Hand, 2018)",
+                "26 Decision APIs  Anomaly Detector - Anomaly Detector allows the monitoring and detection of abnormalities  in time series data.  Content Moderator - Content Moderator provides monitoring for possible offensive,  undesirable, and risky content.  Personalizer - Personalizer allows you to choose the best experience to show to your users,  learning from their real-time behavior.  Public Databases  Introduction to Public Datasets  Datasets can be described as “A collection of related sets of information that is composed of  separate elements but can be manipulated as a unit by a computer” (Oxford, 2019).  There are mainly three kinds of datasets – private, public and semi-public.   •  Public datasets are huge sets of data that are open to the public for their data science projects"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.7241471479324518,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 32,
+            "user_input": "What is the R programming language primarily used for?",
+            "reference": "R is primarily used for statistical computing, especially by data miners and professionals with expertise in statistics and data analysis.",
+            "response": "Based on the provided context, the R programming language is primarily used for statistical computing. It is also mainly used by data miners and people with statistics and data analysis expertise, and it can be used to develop AI-based applications.",
+            "retrieved_contexts": [
+                "29 Introduction to R –Programming  The R-language is a very prominent, free programming language that is used for statistical  computing. Supported by the R Foundation for Statistical Computing, the language is mainly  used by data miners and people with statistics and data analysis expertise. Although the R- programming language has a command-line interface, there are graphical user interfaces  (GUI’s) available such as R-Studio, which works on an integrated development environment  similar to Python.    Introduction to Python  One of the many programming languages that are preferred by developers worldwide is  Python",
+                ". There are various languages to  develop AI-based applications with such as:  •  R-Programming  •  Python"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.8608597914150444,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 33,
+            "user_input": "What are the key features of the Python programming language?",
+            "reference": "Python is an interpreted, interactive, object-oriented programming language that supports classes, modules, dynamic data types, and exceptions. It has clear syntax, a large standard library, and can be extended using C or C++.",
+            "response": "Based on the provided context, the key features of the Python programming language include:\n\n* It is an 'interpreted', interactive, and object-oriented programming language.\n* It incorporates classes, modules, exceptions, and a higher level of data types that are dynamic in nature.\n* Its syntax is designed to be clear and leave no room for ambiguity.\n* Its functionality can be extended in C or C++, allowing it to incorporate a large standard library of functions via a C Script call.\n* It is highly productive compared to other languages like Java and C++, supporting quick prototyping.\n* It can be used procedurally, object-orientated, or functionally depending on the task's requirements.",
+            "retrieved_contexts": [
+                ". It is an ‘interpreted’, interactive, object-oriented programming language that  incorporates classes, modules, higher level of data types which are dynamic in nature, and  exceptions. Python was conceived by Guido van Rossum and the syntax designed to be clear  and leave no room for ambiguity. It has a variety of features that are useful from a  programming point of view and the language functionality can be extended in C or C++  (Python, 2019). This means it has a large standard library of functions which can be  incorporated into the program via a C Script call.  The popularity of Python as a scripting language is due in the main to the fact that it is a highly  productive language when compared to other languages such as Java, C++ etc",
+                ". In other words,  the language supports quick prototyping.   •  Python as a language that can be used procedurally, object-orientated, or functionally  depending on the requirement of the task.  The language is used extensively for server-side web development, mathematical problem  solving, software development and even system scripting. As such, Python can be used for  creating workflows, connecting database systems, and reading/writing and modifying files. It is  also used for handling big data, performing complex mathematical functions and rapid  prototyping."
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.7379718761273527,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 34,
+            "user_input": "What is the main reason for Python’s popularity as a scripting language?",
+            "reference": "Python is popular mainly because it is a highly productive language compared with other languages such as Java and C++.",
+            "response": "Based on the provided context, the main reason for Python’s popularity as a scripting language is the fact that it is a highly productive language when compared to other languages such as Java, C++, etc.",
+            "retrieved_contexts": [
+                ". It is an ‘interpreted’, interactive, object-oriented programming language that  incorporates classes, modules, higher level of data types which are dynamic in nature, and  exceptions. Python was conceived by Guido van Rossum and the syntax designed to be clear  and leave no room for ambiguity. It has a variety of features that are useful from a  programming point of view and the language functionality can be extended in C or C++  (Python, 2019). This means it has a large standard library of functions which can be  incorporated into the program via a C Script call.  The popularity of Python as a scripting language is due in the main to the fact that it is a highly  productive language when compared to other languages such as Java, C++ etc",
+                "30 Here are some of the many reasons that contribute to its popularity amongst developers:   •  Python is a platform-independent language which means that it can work on different platforms  such as Windows, Mac, Linux, Raspberry Pi, etc.  •  The working syntax of Python is simple and easy to understand as it is based on the syntax of  English. This enhances its appeal globally.   •  Python syntax allows developers to write their programs in fewer lines of code when compared  to many other coding languages.  •  The Python language runs on an interpretive platform. This means that as soon as it is written it  can be executed without the phase of compilation to executable machine code. In other words,  the language supports quick prototyping"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9733332500041979,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 35,
+            "user_input": "What functions can Cortana perform through its integration with Windows 10 and Xbox?",
+            "reference": "Cortana can search the Internet using Bing, provide personalized recommendations based on data stored on the user's device, remind users of calendar events.",
+            "response": "Based on the provided context, through its integration with Windows 10, Cortana can:\n* Carry out searches for the user using the Bing search engine\n* Make personalized recommendations using data stored on the user's device\n* Search the Internet\n* Remind you of Calendar events\n* Search for files on your device\n* Open applications\n* Perform many other automated functions\n\nThrough its integration into the Xbox, Cortana allows you to:\n* Voice control the entire system",
+            "retrieved_contexts": [
+                "9  Cortana   As mentioned above, Cortana is example of a voice controlled intelligent system. It uses the  Bing search engine to carry out searches for the user and uses the data stored on the user's  device to make personalized recommendations. Cortana is fully integrated into Windows 10  allowing it not only to search the Internet but via integration with the rest of the operating  system can remind you of Calendar events, search for files on your device, open applications,  and many other automated functions. Cortana is also integrated into the Xbox allowing you to  voice control the entire system.    Fig 1.3: Cortana - Personal Digital Assistant",
+                "8  Microsoft Connected Life  Home automation systems such as Microsoft Connected Life allows home appliances such as  lights, thermostats, speakers, TVs and other home appliances to be connected to a local Wi-Fi  network and therefore the Internet. These devices can then be controlled from any Windows 10  Device, including Tablets. Other appliances can be added to the network via ‘Smart’ Plugs  allowing older devices also to be controlled. When linked to AI supported systems such as  Cortana (see below), the devices can not only be controlled via your personal Windows 10  device but also by your voice,  allowing you to stream music or video from your favorite  provider to capable appliances such as TVs and Speakers"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.6878122029374211,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 36,
+            "user_input": "What is Artificial Intelligence (AI)?",
+            "reference": "Artificial Intelligence is the branch of science and technology devoted to creating machines that can learn, think, and perform tasks intelligently, similar to human beings.",
+            "response": "Based on the provided context, Artificial Intelligence (AI) is:\n\n* The branch of science and technology devoted to the creation of machines that learn and think as intelligently as human beings.\n* Defined by John McCarthy as “The science and engineering of making intelligent machines, especially intelligent computer programs”.\n* An attempt to make a computer, a robot, or other piece of technology ‘think’ and process data in the same way as humans do, with the fundamental premise of creating machines that can intelligently think in the same, or similar, way that humans think.",
+            "retrieved_contexts": [
+                ". The branch of  science and technology devoted to the creation of machines that learn and think as  intelligently as human beings is known as Artificial Intelligence or AI. According to the father of  Artificial Intelligence, John McCarthy, AI is “The science and engineering of making intelligent  machines, especially intelligent computer programs”.  The fundamental premise of AI is that it can create machines that can intelligently think in the  same, or similar, way that humans think. It is designed to acquire knowledge or awareness  (cognizance) from its environment, its circumstances, and entities (humans) by learning  AI operates where efforts are made to make a computer, a robot, or a machine think in the  same way a smart human being thinks",
+                "7  Overview of AI  Artificial Intelligence  Artificial Intelligence (AI) has been an integral part of our lives whether we have realized it or  not. When we book a ticket online, scroll through our newsfeed on our social networking  account, or read the recommendations from an ecommerce site, we are engaging with an AI  component in the background (Medium, 2019). Even the simple chat assistant that we  sometimes encounter whilst shopping online or ordering food is driven by AI.  Fig 1.1: Applications of Artificial Intelligence  Artificial Intelligence is an attempt to make a computer, a robot, or other piece of technology  ‘think’ and process data in the same way as we humans do"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.5104168729042678,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 37,
+            "user_input": "What are some common examples of cloud-based services used in everyday life?",
+            "reference": "Examples include streaming music and movies, online shopping, storing documents and photos on OneDrive, managing emails, downloading mobile applications, uploading and sharing videos.",
+            "response": "Based on the provided context, some common examples of cloud-based services used in everyday life include:\n\n* Listening to streamed music\n* Watching streamed movies\n* Shopping online\n* Storing documents and photos on OneDrive and other cloud services\n* Managing emails via various email providers\n* Downloading applications to phones\n* Uploading videos to share with others\n* Using mobile phone applications to request a taxi",
+            "retrieved_contexts": [
+                ".  •  Public - Available to anybody that wants to purchase or lease the services.  •  Hybrid – Partly available to the public and partly kept for use by the employees.             Fig 1.5: Types of  Clouds              We all use cloud services in one way or other in our day-to-day life in various forms. For  example, we listen to streamed music or watch streamed movies, shop online, store our  documents and photos on OneDrive and other cloud services, manage our mails via various  email providers, download applications to our phones, upload videos to share with others, and  even use mobile phone applications to request a taxi. All of these services are provided via  cloud-based services to us",
+                ". Examples – Microsoft Azure.  •  Software as a Service (SaaS): enables users to connect to various cloud-based applications  through the Internet for a subscription fee. Examples – Office 365, Microsoft 365, Minecraft for  Education etc.  The above-mentioned services together constitute what is known as the Cloud Computing  Stack consisting of IaaS on top, PaaS in the middle, and SaaS on the bottom.  Whilst the usage of cloud-based storage solutions and services to support day-to-day tasks are  growing, it is necessary to keep in mind privacy and security concerns. It is imperative to  address in order to be vigilant in ensuring the security of the environment"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.8666229946832753,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 38,
+            "user_input": "How can AI-based robots help improve the care and well-being of elderly people?",
+            "reference": "AI-based robots can help elderly people maintain independence, reduce the need for care homes and hospitalization, engage in human-like conversations to keep their minds sharp.",
+            "response": "Based on the provided context, AI-supported or intelligent robots and AI-based systems can help elderly people in the following ways:\n\n* They will likely completely transform the way elderly people are cared for, giving them more independence and reducing the need for care homes and hospitalization.\n* They can have human-like conversations with elderly people to keep their minds sharp.\n* They can play a variety of games with elderly people to assist in warding off dementia.",
+            "retrieved_contexts": [
+                "17 In the past, robot arms were used in medical labs, however, with current developments in  technology, AI-supported robots assist the doctors even during complex surgeries performing  repetitive tasks and in some cases, under control of the surgeon, take over elements of  complex and delicate surgery.   Intelligent robots in the future will likely completely transform the way the elderly are cared for,  giving them more independence and thus reducing the need of care homes and  hospitalization.  AI-based systems are being engaged to have human-like conversations with  elderly people to keep their minds sharp as well as paying a variety of games to assist in  warding off dementia.  Agriculture  AI is being used extensively in agriculture (Intel, 2019)",
+                ". With proactive health management, technology has put  the person in control of their own health and holistic well-being.  Additionally, advancements in AI have increased the rate of correct diagnosis and error-free  application of treatment options. This has led to a better understanding of patients’ problems  by doctors, and increased the rate of quality feedback, guidance and counselling, and the  identification of other potentially related medical problems.  The inclusion of AI-based technologies in the medical world has improved services given the  fact that the health sector generates large amounts of data which when processed leads to  timely and appropriate decisions which can be taken by the doctors"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.5963442763925808,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 39,
+            "user_input": "How does Microsoft’s AI Sowing App help farmers determine the optimal sowing date?",
+            "reference": "The app uses Microsoft Cortana Intelligence Suite, including Machine Learning and Power BI, to send sowing advisories to participating farmers via text messages.",
+            "response": "Based on the provided context, Microsoft's AI Sowing App helps farmers determine the optimal sowing date by sending sowing advisories directly to participating farmers.",
+            "retrieved_contexts": [
+                ".  Agriculture  AI is being used extensively in agriculture (Intel, 2019). From counting the number of blooms to  predict the yield in the fields, to the detection of pests and predicting which of the sown crops  will yield the best possible returns, technology is being readied to meet a future global  challenge. According to United Nations’ population division, the entire world population is  estimated to touch 9.7 billion by the year 2050 (UN DESA, 2015) and the challenge we will face  will be to feed such a growing population.   Microsoft in collaboration with ICRISAT, has developed an AI Sowing App powered by  Microsoft Cortana Intelligence Suite including Machine Learning and Power BI. The app sends  sowing advisories to participating farmers on the optimal date to sow",
+                ". The best part – the  farmers don’t need to install any sensors in their fields or incur any capital expenditure. All they  need is a feature phone capable of receiving text messages (Microsoft 2017).  Artificial Intelligence can be used in agriculture to assist in weather prediction and simulate the  impact of current and emerging trends on yield, and therefore global produce.  Here are three  major categories of applications of AI in agriculture:  •  Agricultural Robots – Development and programming of autonomous machinery to manage  essential tasks in agriculture such as harvesting of the crops at a higher volume and faster pace  than human laborers. This will save both cost and time"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 0.5,
+                "answer_correctness": 0.5908155999843309,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 40,
+            "user_input": "How can AI help retailers improve their business operations?",
+            "reference": "AI uses customer data to identify patterns, analyze trends, and develop models that help retailers improve customer satisfaction, understand purchasing trends.",
+            "response": "Based on the provided context, AI can help retailers in their business operations in the following ways:\n\n* By developing customer-facing AI functionality (such as self-service checkouts) designed to reduce costs and increase sales throughput.\n* By assisting customers in a trouble-free shopping experience, which increases customer satisfaction.\n* By collecting the right kind of data to recognize patterns, act on them, learn as it goes, and analyze trends and commonalities in the data.\n* By using customer data to produce appropriate models to solve specific problems such as improving customer satisfaction, identifying purchasing trends and routes taken by customers through the store, and maintaining the correct stock level.\n* By predicting activities that increase sales (for example, prompting customers to buy more through cashback offers).\n* By improving the customer experience through strengthened engagement, with the aim of building long-term loyal relationships.\n* By using sales data correlated against customer information to produce an AI model that translates into ways retailers can increase turnover by providing customers with what they want and when they want it.",
+            "retrieved_contexts": [
+                ". Development of  customer-facing AI functionality such as self-service checkouts are designed to benefit retailers  by reducing costs and increasing sales throughput, and assist customers in a trouble-free  shopping experience, thereby increasing customer satisfaction.  How can AI help retailers in their business? As we all know AI is powered by data, the system  needs to collect the right kind of data in order to recognize a pattern act on that pattern,  learning as it goes, analyzing trends and commonalities in the data. Customer data is used to  produce  an appropriate model to solve specific problems such as customer satisfaction,  purchasing trends, routes taken by customers through the store, maintain the correct stock  level etc. (Hudson, 2019)",
+                ". (Hudson, 2019).  One of the many benefits of using AI-driven machines is that it can predict activities that  increase sales (Trivedi, 2019). For example, if the customer is issued a cashback for a purchase,  this may prompt them to buy more, therefore generating more sales. Another benefit of AI in  retail is to improve the customer experience by  strengthening engagement with the customer,  with the aim of building a long-term loyal relationship.  The data set required in this example would be sales data correlated against customer  information. This data set is run through the appropriate machine learning algorithm to  produce an AI model. This model is translated into ways in which the retailer can increase  turnover by providing the customer what they want and when they want it"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.3301094263268499,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        }
+    ],
+    "unanswerable": [
+        {
+            "question_id": 41,
+            "user_input": "What is the capital city of Australia?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 21  Virtual Agents .......................................................................................................................................................................... 21  Exposure to AI and its applications across different industries ............................................................................ 21  Conversational AI .................................................................................................................................................................... 23  Application Program Interfaces (APIs) .................................................................................................",
+                ". 26  Computer Languages to Develop AI-based Applications ................................................................. 27  Introduction to R –Programming ..................................................................................................................................... 29  Introduction to Python ......................................................................................................................................................... 29  Textbook Assessments .............................................................................................................................. 30  Practical Assignment/Lab Work .............................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 42,
+            "user_input": "What is 15 × 8?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 15  Areas of Application of AI in our Daily Life .......................................................................................... 16  AI and Its Applications .......................................................................................................................................................... 20  Natural Language Generation (NLG) ............................................................................................................................... 20  Speech recognition ...............................................................................................................................................................",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 43,
+            "user_input": "In which year did World War II end?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 25  Decision APIs ............................................................................................................................................................................ 26  Public Databases ......................................................................................................................................... 26  Introduction to Public Datasets......................................................................................................................................... 26  Using Public Use Datasets ..................................................................................................................................................",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 44,
+            "user_input": "Which planet is known as the Red Planet?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". However, this  is not the only reason for its immense popularity.",
+                "29 Introduction to R –Programming  The R-language is a very prominent, free programming language that is used for statistical  computing. Supported by the R Foundation for Statistical Computing, the language is mainly  used by data miners and people with statistics and data analysis expertise. Although the R- programming language has a command-line interface, there are graphical user interfaces  (GUI’s) available such as R-Studio, which works on an integrated development environment  similar to Python.    Introduction to Python  One of the many programming languages that are preferred by developers worldwide is  Python"
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 45,
+            "user_input": "Who wrote Romeo and Juliet?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". It is an ‘interpreted’, interactive, object-oriented programming language that  incorporates classes, modules, higher level of data types which are dynamic in nature, and  exceptions. Python was conceived by Guido van Rossum and the syntax designed to be clear  and leave no room for ambiguity. It has a variety of features that are useful from a  programming point of view and the language functionality can be extended in C or C++  (Python, 2019). This means it has a large standard library of functions which can be  incorporated into the program via a C Script call.  The popularity of Python as a scripting language is due in the main to the fact that it is a highly  productive language when compared to other languages such as Java, C++ etc",
+                "28                                       Fig 1.10: Interaction  between Cloud  Computing and  Artificial Intelligence"
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 46,
+            "user_input": "What is the largest ocean in the world?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". However, this  is not the only reason for its immense popularity.",
+                "25 Translator Speech - Translator Speech is a machine translation service.    Language APIs  Language Understanding (LUIS) - Language Understanding service (LUIS) allows the  application to understand what a person wants in their own words.  QnA Maker - QnA Maker allows the building of a question and answer service from a semi- structured content.  Text Analytics - Text Analytics provides natural language processing over raw text for  sentiment analysis, key phrase extraction and language detection.  Translator Text - Translator text provides machine-based text translation in near real-time.  Video Indexer - Video Indexer enables the extraction of metadata from a video"
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 47,
+            "user_input": "How many bones are there in the adult human body?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                "3  Practical Question ....................................................................................................................................... 34  Links for Further Reading ......................................................................................................................... 35  Reference Links ........................................................................................................................................... 36  Glossary ......................................................................................................................................................... 38",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 48,
+            "user_input": "How many players are there on a football (soccer) team on the field at the start of a match?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 31  Questions to ponder upon ....................................................................................................................... 32",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 49,
+            "user_input": "What is the square root of 144?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                "3  Practical Question ....................................................................................................................................... 34  Links for Further Reading ......................................................................................................................... 35  Reference Links ........................................................................................................................................... 36  Glossary ......................................................................................................................................................... 38",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        },
+        {
+            "question_id": 50,
+            "user_input": "Who was the first person to walk on the Moon?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 31  Questions to ponder upon ....................................................................................................................... 32",
+                "20 AI and Its Applications  AI is growing in its applications, some even with impressive capabilities such as self-driving  vehicles or social humanoids. Though currently, we do not have a fully functional AI based  robot, it seems just a matter of time before we will have a fully functional humanoid capable of  working with us or even supporting us in our homes.  Here are a few applications which we regularly use which are extremely important in  developing any technology that can engage in the same way humans can be in real life.    Natural Language Generation (NLG)  Natural Language Generation (NLG) is a sub-discipline of AI that recognizes human language  in text form and converts it into a form which enables the computer system to communicate  the data efficiently and accurately"
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1
+            }
+        }
+    ]
+}

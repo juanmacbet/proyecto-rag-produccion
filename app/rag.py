@@ -85,7 +85,7 @@ Question:
 # 4. EJECUTAR EL RAG
 # ==========================================
 
-def ask_question(pregunta):
+def ask_question(pregunta, return_contexts=False):
 
     if not isinstance(pregunta, str) or not pregunta.strip():
         raise ValueError("La pregunta no puede estar vacía.")
@@ -199,5 +199,13 @@ def ask_question(pregunta):
         raise ValueError(
             "Gemini no ha devuelto una respuesta válida."
         )
+
+    if return_contexts:
+        return {
+            "response": response.text,
+            "retrieved_contexts": [
+                chunk["text"] for chunk in top_chunks
+            ]
+        }
 
     return response.text

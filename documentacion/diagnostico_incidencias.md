@@ -15,8 +15,6 @@ Se utilizan para detectar:
 - `docker compose ps -a`: consultar el estado de los contenedores.
 - `docker stats`: consultar el consumo de CPU y memoria.
 
-![Stats Docker](images/guia_stats_docker.png)
-
 
 ### Grafana
 Permite visualizar el estado general del sistema mediante el dashboard de monitorización.
@@ -26,8 +24,6 @@ Se utiliza para detectar:
 - Aumento de errores en las solicitudes HTTP.
 - Incrementos en los tiempos de respuesta.
 - Consumo elevado de CPU o memoria.
-
-![Grafana](images/guia_grafana.png)
 
 
 ### Prometheus

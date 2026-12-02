@@ -1,0 +1,303 @@
+[
+    {
+        "question_id": 1,
+        "user_input": "What does artificial intelligence need to study to process data and solve problems in a way similar to humans?",
+        "reference": "Artificial intelligence needs to study how the human brain thinks, learns, and makes decisions when solving problems or executing tasks.",
+        "answerable": true
+    },
+    {
+        "question_id": 2,
+        "user_input": "What are the two main elements of an AI system?",
+        "reference": "An AI system consists of an agent and its surrounding environment.",
+        "answerable": true
+    },
+    {
+        "question_id": 3,
+        "user_input": "How does cloud computing store, manage, and process data?",
+        "reference": "Cloud computing uses a robust network of remote servers connected via the Internet to store, manage, and process data.",
+        "answerable": true
+    },
+    {
+        "question_id": 4,
+        "user_input": "Where does a cloud computing system store its critical data?",
+        "reference": "It stores its critical data on remote servers.",
+        "answerable": true
+    },
+    {
+        "question_id": 5,
+        "user_input": "What techniques do cloud storage services use to improve data mobility and speed?",
+        "reference": "Cloud storage services use advanced data compression techniques to ensure greater data mobility at greater speed.",
+        "answerable": true
+    },
+    {
+        "question_id": 6,
+        "user_input": "What does Infrastructure as a Service (IaaS) provide to users?",
+        "reference": "IaaS provides users with subscription-based access to servers, operating systems, virtual machines, networks, and storage capabilities.",
+        "answerable": true
+    },
+    {
+        "question_id": 7,
+        "user_input": "What is the main purpose of Platform as a Service (PaaS)?",
+        "reference": "PaaS supports the development and testing of software applications without requiring large internal infrastructure, while providing developers with a range of useful tools.",
+        "answerable": true
+    },
+    {
+        "question_id": 8,
+        "user_input": "How are IaaS, PaaS, and SaaS arranged in the Cloud Computing Stack?",
+        "reference": "IaaS is at the top, PaaS is in the middle, and SaaS is at the bottom.",
+        "answerable": true
+    },
+    {
+        "question_id": 9,
+        "user_input": "Why must customers understand the extent of security provided by the cloud provider?",
+        "reference": "Customers must understand the security provided by the cloud provider so they can add additional layers of security to protect their data.",
+        "answerable": true
+    },
+    {
+        "question_id": 10,
+        "user_input": "What is one primary aim of health-related AI applications?",
+        "reference": "One primary aim is to analyze the relationships between prevention or treatment techniques and patient outcomes.",
+        "answerable": true
+    },
+    {
+        "question_id": 11,
+        "user_input": "How have advancements in AI improved medical diagnosis and treatment?",
+        "reference": "Advancements in AI have increased the rate of correct diagnoses and error-free treatment applications, helping doctors better understand patients’ problems and improve feedback, and the identification of related medical problems.",
+        "answerable": true
+    },
+    {
+        "question_id": 12,
+        "user_input": "How does AI use predictive analytics to support clinical decision-making?",
+        "reference": "AI processes large amounts of healthcare data and uses pattern recognition to identify risk patterns in patients or predispositions to certain diseases, supporting timely and appropriate clinical decisions.",
+        "answerable": true
+    },
+    {
+        "question_id": 13,
+        "user_input": "How do AI-supported robots assist doctors during complex surgeries?",
+        "reference": "They perform repetitive tasks and, in some cases, take over elements of complex and delicate surgery under the surgeon’s control.",
+        "answerable": true
+    },
+    {
+        "question_id": 14,
+        "user_input": "How is AI being used in agriculture to help address future global food demands?",
+        "reference": "AI is used to count blooms, predict crop yields, detect pests, and identify which crops are likely to provide the best returns, helping address the challenge of feeding a growing global population.",
+        "answerable": true
+    },
+    {
+        "question_id": 15,
+        "user_input": "How can artificial intelligence help predict agricultural yields?",
+        "reference": "AI can assist with weather prediction and simulate the impact of current and emerging trends on crop yields and global agricultural production.",
+        "answerable": true
+    },
+    {
+        "question_id": 16,
+        "user_input": "How can AI-powered chatbots improve customer interactions in the retail industry?",
+        "reference": "AI-powered chatbots interact with customers to understand their enquiries or purchases and respond accordingly.",
+        "answerable": true
+    },
+    {
+        "question_id": 17,
+        "user_input": "How does AI assist human resources departments in workforce recruitment?",
+        "reference": "AI helps managers create convincing job requirements by analyzing data from similar job postings that have been successful.",
+        "answerable": true
+    },
+    {
+        "question_id": 18,
+        "user_input": "How does artificial intelligence predict and fulfill subsequent instructions and tasks?",
+        "reference": "AI identifies patterns and draws intelligent connections, enabling it to predict and fulfill the next set of instructions and tasks independently when performing repetitive tasks.",
+        "answerable": true
+    },
+    {
+        "question_id": 19,
+        "user_input": "How does AI help users play music through voice commands on their smartphones?",
+        "reference": "The phone analyzes the user's speech, understands the command, searches for the requested song, and plays it.",
+        "answerable": true
+    },
+    {
+        "question_id": 20,
+        "user_input": "What potential role could fully functional humanoid robots play in the future?",
+        "reference": "Fully functional humanoid robots could work alongside humans and provide support in their homes.",
+        "answerable": true
+    },
+    {
+        "question_id": 21,
+        "user_input": "What is the main purpose of Natural Language Generation (NLG)?",
+        "reference": "NLG recognizes human language in text form and converts it into a format that enables computer systems to communicate data efficiently and accurately.",
+        "answerable": true
+    },
+    {
+        "question_id": 22,
+        "user_input": "What is speech recognition technology used for?",
+        "reference": "Speech recognition captures and analyzes human speech and converts it into instructions to perform tasks when required.",
+        "answerable": true
+    },
+    {
+        "question_id": 23,
+        "user_input": "How do RPA systems create and execute automated tasks?",
+        "reference": "RPA systems create a list of actions by observing a user performing a task in software, then automate the task by repeating those actions directly in the software.",
+        "answerable": true
+    },
+    {
+        "question_id": 24,
+        "user_input": "How can Conversational AI improve customer service in businesses?",
+        "reference": "Conversational AI can keep customers engaged, personalize their experiences, handle large numbers of queries simultaneously, reduce query resolution time, and resolve queries effectively.",
+        "answerable": true
+    },
+    {
+        "question_id": 25,
+        "user_input": "What are the two tasks performed by Natural Language Understanding (NLU)?",
+        "reference": "Intent classification and entity extraction.",
+        "answerable": true
+    },
+    {
+        "question_id": 26,
+        "user_input": "What is entity extraction in Natural Language Processing?",
+        "reference": "Entity extraction is the process of recognizing key pieces of information in a text, such as the time, place, and name of a user, to provide additional context related to intent.",
+        "answerable": true
+    },
+    {
+        "question_id": 27,
+        "user_input": "What is the main purpose of APIs in AI application development?",
+        "reference": "APIs help developers build intelligent applications without requiring direct AI or data science skills or knowledge.",
+        "answerable": true
+    },
+    {
+        "question_id": 28,
+        "user_input": "How are public datasets used in machine learning?",
+        "reference": "Public datasets are used to train machine learning models and improve predictive analysis.",
+        "answerable": true
+    },
+    {
+        "question_id": 29,
+        "user_input": "Who can access private datasets?",
+        "reference": "Private datasets can only be accessed by a limited number of people within a specific group or organization and cannot be shared with people outside that group.",
+        "answerable": true
+    },
+    {
+        "question_id": 30,
+        "user_input": "Why is a good internet connection with no download limits important when using public datasets?",
+        "reference": "Public dataset files are often very large and occupy a lot of memory, so a good internet connection and unlimited downloading are important.",
+        "answerable": true
+    },
+    {
+        "question_id": 31,
+        "user_input": "How can collected personal data be misused?",
+        "reference": "Collected personal data can be misused for privacy breaches, blackmail, and other illegal activities. It may reveal an individual's daily routines, interests, beliefs, and personal activities, potentially causing discomfort or embarrassment if their identity is revealed.",
+        "answerable": true
+    },
+    {
+        "question_id": 32,
+        "user_input": "What is the R programming language primarily used for?",
+        "reference": "R is primarily used for statistical computing, especially by data miners and professionals with expertise in statistics and data analysis.",
+        "answerable": true
+    },
+    {
+        "question_id": 33,
+        "user_input": "What are the key features of the Python programming language?",
+        "reference": "Python is an interpreted, interactive, object-oriented programming language that supports classes, modules, dynamic data types, and exceptions. It has clear syntax, a large standard library, and can be extended using C or C++.",
+        "answerable": true
+    },
+    {
+        "question_id": 34,
+        "user_input": "What is the main reason for Python’s popularity as a scripting language?",
+        "reference": "Python is popular mainly because it is a highly productive language compared with other languages such as Java and C++.",
+        "answerable": true
+    },
+    {
+        "question_id": 35,
+        "user_input": "What functions can Cortana perform through its integration with Windows 10 and Xbox?",
+        "reference": "Cortana can search the Internet using Bing, provide personalized recommendations based on data stored on the user's device, remind users of calendar events.",
+        "answerable": true
+    },
+    {
+        "question_id": 36,
+        "user_input": "What is Artificial Intelligence (AI)?",
+        "reference": "Artificial Intelligence is the branch of science and technology devoted to creating machines that can learn, think, and perform tasks intelligently, similar to human beings.",
+        "answerable": true
+    },
+    {
+        "question_id": 37,
+        "user_input": "What are some common examples of cloud-based services used in everyday life?",
+        "reference": "Examples include streaming music and movies, online shopping, storing documents and photos on OneDrive, managing emails, downloading mobile applications, uploading and sharing videos.",
+        "answerable": true
+    },
+    {
+        "question_id": 38,
+        "user_input": "How can AI-based robots help improve the care and well-being of elderly people?",
+        "reference": "AI-based robots can help elderly people maintain independence, reduce the need for care homes and hospitalization, engage in human-like conversations to keep their minds sharp.",
+        "answerable": true
+    },
+    {
+        "question_id": 39,
+        "user_input": "How does Microsoft’s AI Sowing App help farmers determine the optimal sowing date?",
+        "reference": "The app uses Microsoft Cortana Intelligence Suite, including Machine Learning and Power BI, to send sowing advisories to participating farmers via text messages.",
+        "answerable": true
+    },
+    {
+        "question_id": 40,
+        "user_input": "How can AI help retailers improve their business operations?",
+        "reference": "AI uses customer data to identify patterns, analyze trends, and develop models that help retailers improve customer satisfaction, understand purchasing trends.",
+        "answerable": true
+    },
+    {
+        "question_id": 41,
+        "user_input": "What is the capital city of Australia?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 42,
+        "user_input": "What is 15 × 8?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 43,
+        "user_input": "In which year did World War II end?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 44,
+        "user_input": "Which planet is known as the Red Planet?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 45,
+        "user_input": "Who wrote Romeo and Juliet?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 46,
+        "user_input": "What is the largest ocean in the world?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 47,
+        "user_input": "How many bones are there in the adult human body?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 48,
+        "user_input": "How many players are there on a football (soccer) team on the field at the start of a match?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 49,
+        "user_input": "What is the square root of 144?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    },
+    {
+        "question_id": 50,
+        "user_input": "Who was the first person to walk on the Moon?",
+        "reference": "Sorry, I can't help you with that.",
+        "answerable": false
+    }
+    
+]

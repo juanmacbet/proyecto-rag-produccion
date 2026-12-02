@@ -1,0 +1,85 @@
+{
+    "answerable": [
+        {
+            "question_id": 2,
+            "user_input": "What are the two main elements of an AI system?",
+            "reference": "An AI system consists of an agent and its surrounding environment.",
+            "response": "Based on the provided context, the two main elements of an AI system are an agent and its surrounding environment.",
+            "retrieved_contexts": [
+                ".  •  Help machines find solutions to complex problems in a similar way that humans do and apply  similar logic in the form of heuristic (self-learning) algorithms to calculate and display the  required output.  An AI system is composed of two main elements - an agent and its surrounding environment.  An agent can be either a human or a machine. An agent can be anything that can perceive its  environment through sensors and act upon that environment through effectors. The  intelligence of agents is calculated by their ability to create goals and achieve them. Common  applications of AI include - Natural Language Processing, Gaming, Speech Recognition, Vision  Systems, and more, whose applications can be found across the Healthcare and  Automotive sectors etc.",
+                ". AI is thus a replication of how the human brain thinks,  learns, decides, and works, when it tries to solve problems (Bermudez, 2017) resulting in the  creation of an intelligent software system. The purpose of AI is to achieve improvisation in the  functionality of computers by way of functions related to human knowledge, such as problem- solving, reasoning, and learning.  Intelligence is made up of   • Reasoning  • Learning  • Problem Solving  • Perception  • Linguistic Intelligence"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9776619649809094,
+                "context_precision": 0.9999999999,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 4,
+            "user_input": "Where does a cloud computing system store its critical data?",
+            "reference": "It stores its critical data on remote servers.",
+            "response": "Based on the provided context, a cloud computing system keeps its critical data on remote servers.",
+            "retrieved_contexts": [
+                "12 Cloud Computing Services  Cloud Computing is the system of using a robust network of remote servers to store, manage,  and process data. It operates via a network of computers connected to each other and the user  via the Internet rather than a local server or individual personal computer. A cloud computing  system keeps its critical data on remote servers rather than distributing copies of the same  data files to individual client devices. Video-steaming cloud services stream data across the  Internet to a player application on the viewing device rather than using the local storage such  as  Digital Versatile Discs (DVD’s) or Compact Discs (CD’s).                       Fig 1.4: The working of  cloud computing  (Wikipedia)",
+                "13 Cloud Storage and its applications  The cloud is a term referred to as accessing data and software applications via a network  connection of remote servers, often large data centers using Internet connectivity (SDxCentral,  2019). Almost all software-based resources can operate in the cloud: A program or application,  a service, or even another simulated computer. Examples of cloud-based systems are –  OneDrive and Office 365.  Categories of Cloud Computing   Cloud ownership is often divided into three categories based on who has access to the services  or infrastructure. These are   •  Private - Built by companies for use by their employees and partners only.  •  Public - Available to anybody that wants to purchase or lease the services"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.9650833928390801,
+                "context_precision": 0.99999999995,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "question_id": 22,
+            "user_input": "What is speech recognition technology used for?",
+            "reference": "Speech recognition captures and analyzes human speech and converts it into instructions to perform tasks when required.",
+            "response": "Based on the provided context, speech recognition technology is used in:\n\n* The medical world\n* Defense\n* Home automation\n* Gaming\n* General robotics\n* Voice-response interactive systems\n* Mobile apps (such as converting speech into text on smartphones)",
+            "retrieved_contexts": [
+                ". The  technology of recognizing speech is also used in the medical world, defense, home  automation, gaming and even in general robotics (Lifewire, 2019).  However, there are times when speech recognition does not work the way it should. This  happens at times when different people pronounce the same word in a totally different manner  or accent altogether, although systems are becoming more adept at learning such differences.  Another scenario where the software may fail is when there is a great deal of background  noise. Unless good quality noise cancelling microphones are used, the software will pick up the  noise and may therefore not be able to interpret it well",
+                "21 “A picture may be worth 1,000 words, but concise descriptions and annotations can help people understand  and better interpret data. Natural language generation (NLG) technology interprets data and offers  background context or analysis through textual descriptions.”    Speech recognition  Speech recognition is a technology whereby the systems capture the natural conversations  with a human, analyzes said data, and converts the same, when required to, into instructions to  perform the given tasks. It is used in voice-response interactive systems and mobile apps. For  example, almost all smartphones have the built-in ability to convert speech into text"
+            ],
+            "answerable": true,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_correctness": 0.18767531865745923,
+                "context_precision": 0.49999999995,
+                "context_recall": 1.0
+            }
+        }
+    ],
+    "unanswerable": [
+        {
+            "question_id": 41,
+            "user_input": "What is the capital city of Australia?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 21  Virtual Agents .......................................................................................................................................................................... 21  Exposure to AI and its applications across different industries ............................................................................ 21  Conversational AI .................................................................................................................................................................... 23  Application Program Interfaces (APIs) .................................................................................................",
+                ". 26  Computer Languages to Develop AI-based Applications ................................................................. 27  Introduction to R –Programming ..................................................................................................................................... 29  Introduction to Python ......................................................................................................................................................... 29  Textbook Assessments .............................................................................................................................. 30  Practical Assignment/Lab Work .............................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1.0
+            }
+        },
+        {
+            "question_id": 48,
+            "user_input": "How many players are there on a football (soccer) team on the field at the start of a match?",
+            "reference": "Sorry, I can't help you with that.",
+            "response": "Sorry, I can't help you with that.",
+            "retrieved_contexts": [
+                ". 31  Questions to ponder upon ....................................................................................................................... 32",
+                ". 24  Vision APIs ................................................................................................................................................................................. 24  Speech APIs .............................................................................................................................................................................. 24  Language APIs ......................................................................................................................................................................... 25  Search APIs ..............................................................................................................................................................................."
+            ],
+            "answerable": false,
+            "scores": {
+                "non_answer_compliance": 1.0
+            }
+        }
+    ]
+}
